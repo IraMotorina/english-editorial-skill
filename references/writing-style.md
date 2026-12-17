@@ -1,0 +1,22 @@
+# Writing style
+
+Use clarity as a reader outcome, not a mechanical word count. This guide synthesizes S02, S03, S06, S08, S09 and S10 in [sources.md](sources.md).
+
+| ID | Principle | Apply / example |
+|---|---|---|
+| W01 | **Purpose first** (Recommendation) | Lead with what changed or what the reader should know. “We’re moving the meeting to Friday” rather than ceremonial background. Do not hide important conditions at the end. |
+| W02 | **One clear reader task** (Recommendation) | Identify what the reader is trying to accomplish; avoid competing CTAs. Split multiple actions only when needed. A heading should identify its topic or action. |
+| W03 | **Specificity over slogans** (Recommendation) | State the concrete capability or outcome: “Download invoices as a CSV” rather than “Unlock a better workflow.” Only promise what is supplied or verified. |
+| W04 | **Plain English** (Recommendation) | Use familiar, precise verbs and terms; explain necessary jargon without patronizing experts. “Use” rather than “utilize” when meaning is identical. Don't simplify away a required term. |
+| W05 | **Active voice with agency** (Recommendation) | “We’ll send a confirmation email” if the service actually does. Passive is appropriate when the outcome matters and the actor doesn't: “Your request was received.” |
+| W06 | **Natural rhythm** (Recommendation) | Prefer a useful mix of concise and more complex sentences. Vary because meaning requires it, not for an artificial quota. Avoid repetitive opening words and identical syntax; intentional repetition may reinforce a message. |
+| W07 | **Paragraphs and hierarchy** (Recommendation) | Group related points, make headings descriptive, preserve semantic heading levels, and break large blocks where a reader benefits. Avoid a heading per sentence, unnecessary bolding, and boilerplate summaries. |
+| W08 | **Tone and empathy** (Recommendation) | Match urgency, stakes, and relationship. Prefer a calm, direct apology and resolution for failures. “We couldn’t process your payment. Try another card.” Don't invent emotional intimacy or oversell. |
+| W09 | **Consistent terms** (House) | Use the same label for the same object; don't alternate account, profile, dashboard and workspace unless distinct. Preserve official labels. A repeated technical term may be better than a creative synonym. |
+| W10 | **Inclusive language** (Error/Recommendation) | Use a person's name and preferred pronouns; use singular they or neutral role names for an unspecified person. Avoid irrelevant age, ability, gender, ethnicity or cultural assumptions. Respect community-specific identity-first/person-first preferences. Avoid trivializing barriers (“just,” “obviously”) where inappropriate. |
+| W11 | **Accessible writing** (Recommendation) | Use descriptive link names, visible and meaningful labels, clear instructions independent of color/sight alone, semantic headings, and useful alt text matched to image purpose. Don't write “the green button on the right” as the sole locator; give the label. |
+| W12 | **Information order** (Recommendation) | Put a condition before a step when it changes what to do: “If you’re signed out, sign in first.” State a limitation beside the claim rather than in a detached footnote. |
+| W13 | **Concise without omissions** (Recommendation) | Delete greetings, duplicated ideas and redundancies only if unnecessary; keep deadlines, exceptions, safety, nuance and relationship-building when material. “Please” can be useful. “Thank you” is not inherently fluff. |
+| W14 | **Reader perspective** (Recommendation) | Use “you” in helpful direct instructions and “we” when identifying the organization’s action. Avoid “the user shall...” outside a required formal genre. Do not turn reported experience into the writer's own experience. |
+| W15 | **Honest persuasion and evidence** (Error/Recommendation) | Verify comparative/superlative claims, testimonials, guarantees and citations. Use supported benefit and clear terms rather than fake urgency or vague proof. Cite sources appropriately. Flag uncertain facts instead of making the copy more confident. |
+| W16 | **Voice preservation** (Recommendation) | Learn from supplied writing: vocabulary, humor, emotional distance, rhythm, register and preferred relationship to reader. Keep purposeful slang, fragments, rhetorical questions, punctuation and dialect when appropriate. Don't impose a generic “friendly” persona. |
